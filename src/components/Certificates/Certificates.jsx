@@ -9,6 +9,10 @@ const certificates = [
     alt: 'Certificado de Analista de Suporte',
   },
   {
+    src: '/images/img-certificates/Digital.jpg',
+    alt: 'Certificado de Segurança',
+  },
+  {
     src: '/images/img-certificates/certificado_tiberio.jpg',
     alt: 'Certificado Start Informática',
   },

@@ -53,9 +53,7 @@ export default function About() {
               infraestrutura de TI, gerenciamento de redes cabeadas e Wi-Fi,
               equipamentos, servidores, controle de acesso, telefonia IP e
               sistemas de monitoramento. Também trabalho com a administração e
-              o suporte aos sistemas hospitalares, como <strong>Hospidata/MV</strong>,
-              além de soluções integradas ao ambiente assistencial, como a
-              <strong> Epimed</strong>.
+              o suporte aos sistemas hospitalares.
             </p>
             <p>
               Também atuo no desenvolvimento web, área
