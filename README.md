@@ -1,16 +1,73 @@
-# React + Vite
+# Saulo Silva | Desenvolvedor Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Desenvolvedor Web com foco na criação de interfaces modernas, aplicações web e soluções digitais.
 
-Currently, two official plugins are available:
+Tenho experiência prática com React, JavaScript, Node.js, PostgreSQL e desenvolvimento de interfaces com HTML e CSS. Também trabalho com ambientes Linux e ferramentas de desenvolvimento.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Portfólio online:** [Acessar meu portfólio](https://portfolio-kappa-jet-56.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tecnologias
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Node.js
+- PostgreSQL
+- Linux
+- Vite
+- Git e GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Projetos em destaque
+
+### 1. Projeto HMAA
+Projeto de desenvolvimento de site institucional para o segmento de saúde.
+
+**Tecnologias:** React, JavaScript, HTML e CSS.
+
+[Ver código-fonte](https://github.com/ssillva1413/Projeto-Hmaa)
+
+### 2. Sistema de Tickets
+Sistema web para gerenciamento de chamados de suporte técnico, com organização de solicitações e acompanhamento de atendimentos.
+
+**Tecnologias:** React, Node.js, Express e PostgreSQL.
+
+[Ver código-fonte](https://github.com/ssillva1413/Sistema_Tickets)
+
+### 3. Portfólio Profissional
+Aplicação web desenvolvida para apresentar meus projetos, competências, serviços e informações profissionais.
+
+**Tecnologias:** React, JavaScript, CSS Modules e Vite.
+
+[Ver demonstração online](https://portfolio-kappa-jet-56.vercel.app/)
+
+[Ver código-fonte](https://github.com/ssillva1413/Portfolio)
+
+---
+
+## 🛠️ Serviços
+
+- Desenvolvimento de sites institucionais.
+- Criação de landing pages.
+- Desenvolvimento de aplicações web.
+- Criação e integração de APIs.
+- Integração com bancos de dados.
+- Manutenção e correção de sistemas.
+- Desenvolvimento de painéis administrativos.
+- Suporte técnico e configuração de ambientes Linux.
+
+## 📚 Atualmente
+
+Buscando aprimorar meus conhecimentos em desenvolvimento Full Stack, arquitetura de aplicações e criação de soluções digitais.
+
+## 📬 Contato
+
+**GitHub:** [@ssillva1413](https://github.com/ssillva1413)
+
+**Portfólio:** [portfolio-kappa-jet-56.vercel.app](https://portfolio-kappa-jet-56.vercel.app/)
+
+---
+
+⭐ Obrigado por visitar meu perfil!
